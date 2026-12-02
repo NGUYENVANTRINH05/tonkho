@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DichVuDonHang/DichVuDonHang.csproj" />
+    <Project Path="src/DichVuTonKho/DichVuTonKho.csproj" />
+    <Project Path="src/UngDungKhach/UngDungKhach.csproj" />
+  </Folder>
+</Solution>
